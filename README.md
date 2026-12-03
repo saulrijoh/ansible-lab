@@ -50,7 +50,7 @@ docker exec server2 ls -l /tmp/ansible-demo
 
 ## Captura de la ejecución
 
-Pendiente: agregar aquí una captura del resultado exitoso del playbook, incluyendo el resumen de ambos servidores, antes de entregar el repositorio.
+![Ejecución exitosa del playbook en ambos servidores](captura.png)
 
 ## Detener el laboratorio
 
